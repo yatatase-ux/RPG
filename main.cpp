@@ -1,5 +1,5 @@
 ﻿#include <iostream>
-#include "Scene/SceneManager.h"
+#include "SceneManager.h"
 
 int main()
 {
