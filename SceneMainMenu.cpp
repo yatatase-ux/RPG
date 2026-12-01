@@ -16,6 +16,11 @@ SCENE_UPDATE(SceneMainMenu)
 
 }
 
+SCENE_DRAW(SceneMainMenu)
+{
+
+}
+
 SCENE_EXIT(SceneMainMenu)
 {
 

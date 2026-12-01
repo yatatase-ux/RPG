@@ -16,6 +16,10 @@ int main()
             break;
         }
 
-        SM.Update(1.0f);
+        SM.Input();
+        SM.Update(1.0f / 60.0f);
+        SM.Draw();      // 変化があったときだけ実際に描かれる
+
+        Sleep(16);      // CPUを100%使い続けないように（約60fps）
     }
 }
