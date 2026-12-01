@@ -2,16 +2,17 @@
 #include "SceneManager.h"
 #include "SceneInGame.h"
 #include <memory>
-#include <Windows.h>
+#include "Key.h"
 
 int main()
 {
     SceneManager& SM = SceneManager::Instance(std::make_unique<SceneInGame>());
+    Key Key;
 
     while(true)
     {
         // ESCキーが押されたらループを抜ける
-        if (GetAsyncKeyState(VK_ESCAPE) & 0x8000)
+        if (Key.Check(ESC))
         {
             break;
         }
