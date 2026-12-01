@@ -19,6 +19,18 @@
     <Filter Include="ソース ファイル\Scene\00 - Base/Manager">
       <UniqueIdentifier>{14ce31e8-ef8f-4f89-8cdc-896b11804220}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Scene\10 - Title">
+      <UniqueIdentifier>{82e066a9-9068-435e-9959-6a069c8d0e86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\20 - MainMenu">
+      <UniqueIdentifier>{1eaa73c5-5f1f-4246-839e-786f28cac335}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\30 - InGame">
+      <UniqueIdentifier>{34d44274-c2db-4140-a388-bd8e19e85f0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ソース ファイル\Scene\40 - Result">
+      <UniqueIdentifier>{415b83ef-77b0-4032-bfd5-2d6576a72ccb}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -28,16 +40,16 @@
       <Filter>ソース ファイル\Scene\00 - Base/Manager</Filter>
     </ClCompile>
     <ClCompile Include="SceneTitle.cpp">
-      <Filter>ソース ファイル\Scene</Filter>
+      <Filter>ソース ファイル\Scene\10 - Title</Filter>
     </ClCompile>
     <ClCompile Include="SceneMainMenu.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Scene\20 - MainMenu</Filter>
     </ClCompile>
     <ClCompile Include="SceneInGame.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Scene\30 - InGame</Filter>
     </ClCompile>
     <ClCompile Include="SceneResult.cpp">
-      <Filter>ソース ファイル</Filter>
+      <Filter>ソース ファイル\Scene\40 - Result</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -48,16 +60,16 @@
       <Filter>ソース ファイル\Scene\00 - Base/Manager</Filter>
     </ClInclude>
     <ClInclude Include="SceneTitle.h">
-      <Filter>ソース ファイル\Scene</Filter>
+      <Filter>ソース ファイル\Scene\10 - Title</Filter>
     </ClInclude>
     <ClInclude Include="SceneMainMenu.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ソース ファイル\Scene\20 - MainMenu</Filter>
     </ClInclude>
     <ClInclude Include="SceneInGame.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ソース ファイル\Scene\30 - InGame</Filter>
     </ClInclude>
     <ClInclude Include="SceneResult.h">
-      <Filter>ヘッダー ファイル</Filter>
+      <Filter>ソース ファイル\Scene\40 - Result</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
