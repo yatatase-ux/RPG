@@ -14,9 +14,9 @@ SCENE_INPUT(SceneInGame)
 SCENE_UPDATE(SceneInGame)
 {
 
+	std::cout << "hoo";
 }
 
 SCENE_EXIT(SceneInGame)
 {
-
 }

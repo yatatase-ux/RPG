@@ -19,7 +19,7 @@ void SceneManager::ChangeScene(std::unique_ptr<SceneBase> nextScene)
 
 void SceneManager::Update(float deltaTime)
 {
-	gameTime += deltaTime;
+//	gameTime += deltaTime;
 
-	currentScene->OnUpdate(this, gameTime);
+	currentScene->OnUpdate(this, deltaTime);
 }
