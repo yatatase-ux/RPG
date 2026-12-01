@@ -131,6 +131,7 @@
     <ClCompile Include="SceneTitle.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Key.h" />
     <ClInclude Include="SceneBase.h" />
     <ClInclude Include="SceneInGame.h" />
     <ClInclude Include="SceneMainMenu.h" />
