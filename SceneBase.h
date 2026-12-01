@@ -5,7 +5,16 @@ class SceneManager;
 
 class SceneBase
 {
+private:
+
+	friend class SceneManager;   // フラグを下ろせるのはマネージャーだけ
+
+	bool isDirty = true;         // 最初の1回は必ず描く
+
 protected:
+
+	// 状態を変えたら呼ぶ（次の Draw で描き直される）
+	void RequestRedraw() { isDirty = true; }
 
 public:
 	virtual ~SceneBase() = default;
@@ -13,6 +22,7 @@ public:
 	virtual void OnEnter(SceneManager* manager) = 0;
 	virtual void OnInput(SceneManager* manager) = 0;
 	virtual void OnUpdate(SceneManager* manager, float deltaTime) = 0;
+	virtual void OnDraw(SceneManager* manager) = 0;
 	virtual void OnExit(SceneManager* manager) = 0;
 };
 
@@ -21,6 +31,7 @@ public:
 	void OnEnter(SceneManager* manager) override;\
 	void OnInput(SceneManager* manager) override;\
 	void OnUpdate(SceneManager* manager, float deltaTime) override;\
+	void OnDraw(SceneManager* manager) override;\
 	void OnExit(SceneManager* manager) override;
 
 #define SCENE_ENTER(className)\
@@ -31,6 +42,9 @@ public:
 
 #define SCENE_UPDATE(className)\
 	void className::OnUpdate(SceneManager* manager, float deltaTime)
+
+#define SCENE_DRAW(className)\
+	void className::OnDraw(SceneManager* manager)
 
 #define SCENE_EXIT(className)\
 	void className::OnExit(SceneManager* manager)

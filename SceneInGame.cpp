@@ -14,6 +14,10 @@ SCENE_INPUT(SceneInGame)
 SCENE_UPDATE(SceneInGame)
 {
 
+}
+
+SCENE_DRAW(SceneInGame)
+{
 	std::cout << "hoo";
 }
 

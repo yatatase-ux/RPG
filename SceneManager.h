@@ -27,6 +27,8 @@ public:
 
 	void ChangeScene(std::unique_ptr<SceneBase> nextScene);
 
+	void Input();
 	void Update(float deltaTime);
+	void Draw();
 
 };

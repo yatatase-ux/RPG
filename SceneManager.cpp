@@ -17,9 +17,22 @@ void SceneManager::ChangeScene(std::unique_ptr<SceneBase> nextScene)
 	currentScene->OnEnter(this);
 }
 
+void SceneManager::Input()
+{
+	currentScene->OnInput(this);
+}
+
 void SceneManager::Update(float deltaTime)
 {
 //	gameTime += deltaTime;
 
 	currentScene->OnUpdate(this, deltaTime);
+}
+
+void SceneManager::Draw()
+{
+	if (!currentScene->isDirty) return;   // 変化がなければ何もしない
+
+	currentScene->OnDraw(this);
+	currentScene->isDirty = false;
 }
