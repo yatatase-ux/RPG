@@ -2,7 +2,7 @@
 #include <iostream>
 #include <memory>
 
-class SceneBase;
+#include "SceneBase.h"
 
 class SceneManager
 {
