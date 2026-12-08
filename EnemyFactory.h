@@ -2,7 +2,7 @@
 #include "EnemyData.h"
 #include <memory>
 
-class Item;
+class Enemy;
 
 class EnemyFactory
 {
@@ -11,7 +11,7 @@ class EnemyFactory
 
 public:
 
-	static Item* CreateEnemy(int enemyID);
+	static Enemy* CreateEnemy(int enemyID);
 
 	static int GetEnemyTableSize() { return EnemyDataTableSize; };
 

@@ -1,12 +1,12 @@
 #include "Enemy.h"
 
-Item::Item(const EnemyData& d)
+Enemy::Enemy(const EnemyData& d)
 	:data(data)
 {
 
 }
 
-Item::~Item()
+Enemy::~Enemy()
 {
 
 }

@@ -3,7 +3,8 @@
 
 const ItemData ItemFactory::ItemDataTable[] =
 {
-//		{ ID , 名前 , 装備系ならfalse , 対象が敵ならtrue , どのステータスが対象か , 対象のステータスを変更する値},
+//	{ ID, 名前, 装備系ならfalse , 対象が敵ならtrue , どのステータスが対象か , 対象のステータスを変更する値},
+	{  1, "回復薬" , true , false , TargetState::HP , 50},
 };
 
 // データテーブルのサイズ

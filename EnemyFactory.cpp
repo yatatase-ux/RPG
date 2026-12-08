@@ -11,11 +11,11 @@ const EnemyData EnemyFactory::EnemyDataTable[] =
 const int EnemyFactory::EnemyDataTableSize = sizeof(EnemyFactory::EnemyDataTable) / sizeof(EnemyFactory::EnemyDataTable[0]);
 
 
-Item* EnemyFactory::CreateEnemy(int enemyID)
+Enemy* EnemyFactory::CreateEnemy(int enemyID)
 {
 	for (int i = 0; i < EnemyDataTableSize; ++i) {
 		if (EnemyDataTable[i].ID == enemyID) {
-			return new Item(EnemyDataTable[i]);
+			return new Enemy(EnemyDataTable[i]);
 		}
 	}
 
