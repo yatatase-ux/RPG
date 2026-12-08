@@ -1,5 +1,6 @@
 ﻿#include "SceneMainMenu.h"
 #include "SceneManager.h"
+#include "SceneInGame.h"
 
 #include <conio.h>     // キーボード入力を取得するためのライブラリ
 #include <cstdlib>     // system関数を使用するためのライブラリ
@@ -33,12 +34,12 @@ namespace
             if (i == selectedMenu)
             {
                 // 選択マークを表示する
-                std::cout << " ▶ ";
+                std::cout << " -> ";
             }
             else
             {
                 // 選択していない項目には空白を表示する
-                std::cout << "   ";
+                std::cout << "    ";
             }
 
             // メニュー項目の文字を表示する
@@ -71,16 +72,14 @@ SCENE_INPUT(SceneMainMenu)
     }
 
     // 押されたキーの入力情報を取得する
-    int key = _getch();
 
     // 矢印キーが押された場合
-    if (key == 0 || key == 224)
+    if (key.Push(UP) || key.Push(DOWN) || key.Push(LEFT) || key.Push(RIGHT))
     {
         // 矢印キーの詳細な入力情報を取得する
-        key = _getch();
 
         // 上キーが押された場合
-        if (key == 72)
+        if (key.Push(UP))
         {
             // 選択位置を1つ上に移動する
             selectedMenu--;
@@ -94,7 +93,7 @@ SCENE_INPUT(SceneMainMenu)
         }
 
         // 下キーが押された場合
-        else if (key == 80)
+        else if (key.Push(DOWN))
         {
             // 選択位置を1つ下に移動する
             selectedMenu++;
@@ -112,7 +111,7 @@ SCENE_INPUT(SceneMainMenu)
     }
 
     // Enterキーが押された場合
-    else if (key == 13)
+    else if (key.Push(ENTER))
     {
         // 選択されている項目に応じて処理を分ける
         switch (selectedMenu)
@@ -132,6 +131,8 @@ SCENE_INPUT(SceneMainMenu)
             std::cout << "\nゲーム終了を選択しました。" << std::endl;
             break;
         }
+
+		manager->ChangeScene(std::make_unique<SceneInGame>());
     }
 }
 

@@ -4,7 +4,7 @@
 
 SCENE_ENTER(SceneInGame)
 {
-
+	system("cls");
 }
 
 SCENE_INPUT(SceneInGame)
