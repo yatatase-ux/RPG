@@ -1,6 +1,7 @@
 ﻿#pragma once
 #include <iostream>
 #include <memory>
+#include "Key.h"
 
 #include "SceneBase.h"
 
@@ -9,6 +10,8 @@ class SceneManager
 	std::unique_ptr<SceneBase> currentScene;
 	bool isRunning = false;
 	float gameTime = 0.0f;
+
+	Key key;
 
 	// シングルトン
 	SceneManager(std::unique_ptr<SceneBase> initialScene);
@@ -27,6 +30,8 @@ public:
 
 	void ChangeScene(std::unique_ptr<SceneBase> nextScene);
 
+	void Input();
 	void Update(float deltaTime);
+	void Draw();
 
 };

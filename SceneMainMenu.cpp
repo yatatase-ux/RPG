@@ -142,6 +142,11 @@ SCENE_UPDATE(SceneMainMenu)
 }
 
 // メインメニューを終了するときの処理
+SCENE_DRAW(SceneMainMenu)
+{
+
+}
+
 SCENE_EXIT(SceneMainMenu)
 {
 

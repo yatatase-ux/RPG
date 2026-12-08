@@ -71,5 +71,8 @@
     <ClInclude Include="SceneResult.h">
       <Filter>ソース ファイル\Scene\40 - Result</Filter>
     </ClInclude>
+    <ClInclude Include="Key.h">
+      <Filter>ソース ファイル</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
