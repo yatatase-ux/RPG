@@ -3,8 +3,8 @@
 
 const EnemyData EnemyFactory::EnemyDataTable[] =
 {
-//		{ ID , "Name" , HP , ATK , EXP, dropItem_num , dropPer },
-		{ 1 , "Slime", 20, 10, 5, -1, 0},
+//		{ ID , "Name" , ザコかフロアボスかラスボスか , HP , ATK , EXP, dropItem_num , dropPer },
+		{ 1 , "Slime", EnemyType::Noraml, 20, 10, 5, -1, 0},
 };
 
 // データテーブルのサイズ
