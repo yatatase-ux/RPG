@@ -89,5 +89,8 @@
     <ClInclude Include="EnemyFactory.h">
       <Filter>Enemy</Filter>
     </ClInclude>
+    <ClInclude Include="EnemyData.h">
+      <Filter>Enemy</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
