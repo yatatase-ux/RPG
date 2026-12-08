@@ -34,4 +34,10 @@ public:
 	void Update(float deltaTime);
 	void Draw();
 
+	// ゲームを終了させる（メインループを抜ける）
+	void RequestQuit() { isRunning = false; }
+
+	// ゲームが動いているか
+	bool IsRunning() const { return isRunning; }
+
 };
