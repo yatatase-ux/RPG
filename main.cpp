@@ -11,7 +11,8 @@ int main()
     SceneManager& SM = SceneManager::Instance(std::make_unique<SceneTitle>());
     Key Key;
 
-    while(true)
+    // シーンから RequestQuit() が呼ばれたらループを抜ける
+    while(SM.IsRunning())
     {
         // ESCキーが押されたらループを抜ける
         if (Key.Check(ESC))

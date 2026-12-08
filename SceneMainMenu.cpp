@@ -2,7 +2,6 @@
 #include "SceneManager.h"
 #include "SceneInGame.h"
 
-#include <conio.h>     // キーボード入力を取得するためのライブラリ
 #include <cstdlib>     // system関数を使用するためのライブラリ
 #include <iostream>    // 画面に文字を表示するためのライブラリ
 
@@ -65,21 +64,17 @@ SCENE_ENTER(SceneMainMenu)
 // キーボード入力を処理する
 SCENE_INPUT(SceneMainMenu)
 {
-    // キーが押されていない場合は処理を終了する
-    if (!_kbhit())
-    {
-        return;
-    }
-
     // 押されたキーの入力情報を取得する
+    // ※ Push() は「押した瞬間に1回だけ true」を返すので、1フレームに1回だけ呼んで結果を使い回す
+    const bool isUp    = key.Push(UP);
+    const bool isDown  = key.Push(DOWN);
+    const bool isEnter = key.Push(ENTER);
 
     // 矢印キーが押された場合
-    if (key.Push(UP) || key.Push(DOWN) || key.Push(LEFT) || key.Push(RIGHT))
+    if (isUp || isDown)
     {
-        // 矢印キーの詳細な入力情報を取得する
-
         // 上キーが押された場合
-        if (key.Push(UP))
+        if (isUp)
         {
             // 選択位置を1つ上に移動する
             selectedMenu--;
@@ -93,7 +88,7 @@ SCENE_INPUT(SceneMainMenu)
         }
 
         // 下キーが押された場合
-        else if (key.Push(DOWN))
+        else if (isDown)
         {
             // 選択位置を1つ下に移動する
             selectedMenu++;
@@ -111,28 +106,31 @@ SCENE_INPUT(SceneMainMenu)
     }
 
     // Enterキーが押された場合
-    else if (key.Push(ENTER))
+    else if (isEnter)
     {
         // 選択されている項目に応じて処理を分ける
+        // ※ ChangeScene() を呼ぶとこのシーン自身が削除されるので、呼んだ後はメンバーに触らずすぐ return する
         switch (selectedMenu)
         {
             // はじめからが選択された場合
         case 0:
             std::cout << "\nはじめからを選択しました。" << std::endl;
-            break;
+            manager->ChangeScene(std::make_unique<SceneInGame>());
+            return;
 
             // つづきからが選択された場合
         case 1:
             std::cout << "\nつづきからを選択しました。" << std::endl;
-            break;
+            // TODO: セーブデータ読み込みができたらここで読み込む
+            manager->ChangeScene(std::make_unique<SceneInGame>());
+            return;
 
             // ゲーム終了が選択された場合
         case 2:
             std::cout << "\nゲーム終了を選択しました。" << std::endl;
-            break;
+            manager->RequestQuit();
+            return;
         }
-
-		manager->ChangeScene(std::make_unique<SceneInGame>());
     }
 }
 
