@@ -2,7 +2,7 @@
 #include "SceneManager.h"
 
 SceneTitle::SceneTitle()
-	:TITLE_NAME("なんかタイトル名です")
+	:TITLE_NAME("なんかタイトル名です"), key(std::make_unique<Key>()), space_key{ -1,-1 }
 {
 
 }
@@ -10,29 +10,25 @@ SceneTitle::SceneTitle()
 
 SCENE_ENTER(SceneTitle)
 {
-	start = false;
+	std::cout << TITLE_NAME << std::endl;
+	std::cout << "スタートボタンを押してね（スペースキー）" << std::endl;
+	
 }
 
 SCENE_INPUT(SceneTitle)
 {
-	if (JudgePush(' '))
+	if (key.Push(SPACE))
 	{
-		start = true;
+		space_key.keyCode_1 = 1;
 	}
 }
 
 SCENE_UPDATE(SceneTitle)
 {
-	std::cout << TITLE_NAME << std::endl;
-	std::cout << "スタートボタンを押してね（スペースキー）" << std::endl;
-	while(true)
+	if (space_key.keyCode_1 == 1)
 	{
-		if (start)
-		{
-			break;
-		}
+		SceneManager::Instance(nullptr).ChangeScene(std::make_unique<SceneMainMenu>());
 	}
-	SceneManager::Instance(nullptr).ChangeScene(std::make_unique<SceneInGame>());
 }
 
 SCENE_DRAW(SceneTitle)
@@ -45,15 +41,15 @@ SCENE_EXIT(SceneTitle)
 	std::cout << "------------------------------------------------------------------------------------" << std::endl;
 }
 
-bool SceneTitle::JudgePush(const char key)
-{
-	if (_kbhit())
-	{
-		char ch = _getch();
-		if (ch == key)
-		{
-			return true;
-		}
-	}
-	return false;
-}
+//bool SceneTitle::JudgePush(const char key)
+//{
+//	if (_kbhit())
+//	{
+//		char ch = _getch();
+//		if (ch == key)
+//		{
+//			return true;
+//		}
+//	}
+//	return false;
+//}
