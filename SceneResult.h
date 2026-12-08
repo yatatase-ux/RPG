@@ -8,20 +8,41 @@ enum class BattleResult
     LOSE    // ”s–k
 };
 
+// ƒŠƒUƒ‹ƒg‰æ–Ê‚É“n‚·ƒf[ƒ^
+// InGame’S“–‚ªí“¬I—¹‚É‚±‚±‚É‹l‚ß‚Ä“n‚·
+struct ResultData
+{
+    BattleResult result = BattleResult::WIN;
+    int floor = 1;       // “’B‚µ‚½ŠK
+    int level = 1;       // ƒvƒŒƒCƒ„[‚ÌƒŒƒxƒ‹
+    int exp = 0;         // Šl“¾‚µ‚½ŒoŒ±’l
+    int gold = 0;        // Šl“¾‚µ‚½ƒS[ƒ‹ƒh
+    int killCount = 0;   // “|‚µ‚½“G‚Ì”
+};
+
 class SceneResult : public SceneBase
 {
 private:
 
     // í“¬Œ‹‰Ê‚ğŠi”[‚·‚é•Ï”
-    BattleResult result = BattleResult::WIN;
+    ResultData resultData;
+
+    // Œë‚Á‚Ä‚·‚®”²‚¯‚È‚¢‚½‚ß‚Ì‘Ò‚¿ŠÔ
+    float waitTime = 0.0f;
 
 public:
 
     SCENE_CLASS(SceneResult);
 
-    // í“¬Œ‹‰Ê‚ÌŠi”[
-    void SetResult(BattleResult r);
+    // í“¬Œ‹‰Ê‚ÌŠi”[iƒf[ƒ^‚Ü‚Æ‚ß‚Ä“n‚·”Åj
+    void SetResultData(const ResultData& data);
 
     // í“¬Œ‹‰Ê‚Ìæ“¾
+    ResultData GetResultData() const;
+
+    // ŒİŠ·—pFŸ”s‚¾‚¯“n‚·ê‡
+    void SetResult(BattleResult r);
+
+    // ŒİŠ·—pFŸ”s‚¾‚¯æ“¾‚·‚éê‡
     BattleResult GetResult() const;
 };
