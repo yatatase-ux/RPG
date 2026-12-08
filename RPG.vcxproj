@@ -123,6 +123,8 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="EnemyFactory.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="SceneInGame.cpp" />
     <ClCompile Include="SceneMainMenu.cpp" />
@@ -131,6 +133,8 @@
     <ClCompile Include="SceneTitle.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Enemy.h" />
+    <ClInclude Include="EnemyFactory.h" />
     <ClInclude Include="Key.h" />
     <ClInclude Include="SceneBase.h" />
     <ClInclude Include="SceneInGame.h" />
