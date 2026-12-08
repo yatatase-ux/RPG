@@ -1,9 +1,8 @@
 #pragma once
 #include "EnemyData.h"
-//#include "ObjectPool.hpp"
 #include <memory>
 
-class Enemy;
+class Item;
 
 class EnemyFactory
 {
@@ -12,7 +11,7 @@ class EnemyFactory
 
 public:
 
-	static Enemy* CreateEnemy(int enemyID);
+	static Item* CreateEnemy(int enemyID);
 
 	static int GetEnemyTableSize() { return EnemyDataTableSize; };
 

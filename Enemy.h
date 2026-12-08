@@ -1,13 +1,13 @@
 #pragma once
 #include "EnemyData.h"
 
-class Enemy
+class Item
 {
 	EnemyData data;
 
 public:
 
-	Enemy(const EnemyData& d);
-	~Enemy();
+	Item(const EnemyData& d);
+	~Item();
 };
 
