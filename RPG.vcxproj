@@ -134,6 +134,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Enemy.h" />
+    <ClInclude Include="EnemyData.h" />
     <ClInclude Include="EnemyFactory.h" />
     <ClInclude Include="Key.h" />
     <ClInclude Include="SceneBase.h" />
