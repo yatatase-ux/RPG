@@ -1,12 +1,14 @@
 ﻿#include <iostream>
 #include "SceneManager.h"
 #include "SceneInGame.h"
+#include "SceneTitle.h"
+#include "SceneMainMenu.h"
 #include <memory>
 #include "Key.h"
 
 int main()
 {
-    SceneManager& SM = SceneManager::Instance(std::make_unique<SceneInGame>());
+    SceneManager& SM = SceneManager::Instance(std::make_unique<SceneTitle>());
     Key Key;
 
     while(true)

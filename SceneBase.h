@@ -15,7 +15,11 @@ private:
 protected:
 
 	// 状態を変えたら呼ぶ（次の Draw で描き直される）
-	void RequestRedraw() { isDirty = true; }
+	void RequestRedraw() 
+	{
+		system("cls");
+		isDirty = true; 
+	}
 
 public:
 	virtual ~SceneBase() = default;

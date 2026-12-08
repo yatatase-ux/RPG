@@ -19,6 +19,7 @@ enum
 	LEFT,
 	UP,
 	DOWN,
+
 	ENTER,
 	SPACE,
 	ESC,
@@ -44,7 +45,7 @@ class Key
 		{ VK_DOWN, -1 },				// 下キー
 		{ VK_RETURN, -1 },				// Enterキー
 		{ VK_SPACE, -1 },				// Spaceキー
-		{ VK_ESCAPE, -1 }				// Escapeキー
+		{ VK_ESCAPE, -1 },				// Escapeキー
 	};
 
 
