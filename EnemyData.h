@@ -3,8 +3,9 @@
 
 enum class EnemyType
 {
-	Noraml,
+	Normal,
 	Floor,
+	Middle,
 	Final
 };
 
@@ -12,10 +13,13 @@ struct EnemyData
 {
 	int ID = 0;
 	std::string Name = "";
-	EnemyType Type = EnemyType::Noraml;
+	EnemyType Type = EnemyType::Normal;
 	int HP  = 0;
 	int ATK = 0;
 	int EXP = 0;
-	int dropItam_num = -1;
+	std::string atkName = "";
+	int agility = 0;
+	int dropItem_num = -1;
 	int dropPer = 0;
 };
+
