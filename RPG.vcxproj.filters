@@ -40,6 +40,9 @@
     <Filter Include="ソース ファイル\Player">
       <UniqueIdentifier>{182f3cee-5cf4-4c11-8e26-74531c0a75f1}</UniqueIdentifier>
     </Filter>
+    <Filter Include="ソース ファイル\Floor">
+      <UniqueIdentifier>{7c29fa54-565e-41ec-958f-ac48541e30da}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -53,6 +56,12 @@
     </ClCompile>
     <ClCompile Include="SceneMainMenu.cpp">
       <Filter>ソース ファイル\Scene\20 - MainMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="MapAdvent.cpp">
+      <Filter>ソース ファイル\Scene\30 - InGame</Filter>
+    </ClCompile>
+    <ClCompile Include="Battle.cpp">
+      <Filter>ソース ファイル\Scene\30 - InGame</Filter>
     </ClCompile>
     <ClCompile Include="SceneInGame.cpp">
       <Filter>ソース ファイル\Scene\30 - InGame</Filter>
@@ -75,6 +84,12 @@
     <ClCompile Include="Player.cpp">
       <Filter>ソース ファイル\Player</Filter>
     </ClCompile>
+    <ClCompile Include="Floor1.cpp">
+      <Filter>ソース ファイル\Floor</Filter>
+    </ClCompile>
+    <ClCompile Include="MapManager.cpp">
+      <Filter>ソース ファイル\Floor</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="SceneBase.h">
@@ -88,6 +103,12 @@
     </ClInclude>
     <ClInclude Include="SceneMainMenu.h">
       <Filter>ソース ファイル\Scene\20 - MainMenu</Filter>
+    </ClInclude>
+    <ClInclude Include="MapAdvent.h">
+      <Filter>ソース ファイル\Scene\30 - InGame</Filter>
+    </ClInclude>
+    <ClInclude Include="Battle.h">
+      <Filter>ソース ファイル\Scene\30 - InGame</Filter>
     </ClInclude>
     <ClInclude Include="SceneInGame.h">
       <Filter>ソース ファイル\Scene\30 - InGame</Filter>
@@ -118,6 +139,15 @@
     </ClInclude>
     <ClInclude Include="Player.h">
       <Filter>ソース ファイル\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="FloorBase.h">
+      <Filter>ソース ファイル\Floor</Filter>
+    </ClInclude>
+    <ClInclude Include="Floor1.h">
+      <Filter>ソース ファイル\Floor</Filter>
+    </ClInclude>
+    <ClInclude Include="MapManager.h">
+      <Filter>ソース ファイル\Floor</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

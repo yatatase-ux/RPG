@@ -20,5 +20,10 @@ public:
 	//ダメージ
 	int Damage(int damage);
 	int Damage(int damage, const std::string damage_text);
+
+	// ゲッター
+	std::string GetName() { return data.Name; };
+	int GetHP() { return data.HP; };
+	int GetATK() { return data.ATK; };
 };
 
