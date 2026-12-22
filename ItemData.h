@@ -7,7 +7,8 @@ enum class TargetState
 	MP,
 	ATK,
 	EXP,
-	CT
+	DEF,// 防御力
+	CT // 詠唱時間
 };
 
 struct ItemData
@@ -18,4 +19,11 @@ struct ItemData
 	bool isTargetEnemy = false;						// 敵に使うアイテムならTRUE、自分に使うアイテムならFALSE
 	TargetState targetState = TargetState::None;	// 変更するステータスの対象
 	int targetValue = 0;							// 変更するステータスの値
+};
+
+// 所持している装備系アイテムによる上昇量の合計
+struct EquipmentBonus
+{
+	int atk = 0;	// 攻撃力の上昇量
+	int def = 0;	// 守備力の上昇量
 };
