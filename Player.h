@@ -41,7 +41,7 @@ public:
 	/// </summary>
 	void GameStart();
 
-	bool SelectRightMove(Key& key);
+	int SelectRightMove(Key& key);
 
 	/// <summary>
 	/// 指定した技で攻撃する。ダメージを返す。

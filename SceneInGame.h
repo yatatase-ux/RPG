@@ -1,8 +1,10 @@
-#pragma once
+﻿#pragma once
 #include "SceneBase.h"
 #include "Player.h"
+#include "MapAdvent.h"
+#include "Battle.h"
 
-enum class GameState
+enum class GamePhase
 {
 	Map,
 	Battle
@@ -10,11 +12,12 @@ enum class GameState
 
 class SceneInGame :  public SceneBase
 {
-
 	Player player;
+	MapAdvent mapAdvent;
+	Battle battle;
 
-	GameState gs;
+	GamePhase currentPhase = GamePhase::Map;
+
 public:
-	SCENE_CLASS(SceneInGame);
+	SCENE_CLASS(SceneInGame)
 };
-

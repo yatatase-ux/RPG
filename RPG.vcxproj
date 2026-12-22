@@ -123,11 +123,15 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Battle.cpp" />
     <ClCompile Include="Enemy.cpp" />
     <ClCompile Include="EnemyFactory.cpp" />
+    <ClCompile Include="Floor1.cpp" />
     <ClCompile Include="Item.cpp" />
     <ClCompile Include="ItemFactroy.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="MapAdvent.cpp" />
+    <ClCompile Include="MapManager.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="SceneInGame.cpp" />
     <ClCompile Include="SceneMainMenu.cpp" />
@@ -136,13 +140,18 @@
     <ClCompile Include="SceneTitle.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Battle.h" />
     <ClInclude Include="Enemy.h" />
     <ClInclude Include="EnemyData.h" />
     <ClInclude Include="EnemyFactory.h" />
+    <ClInclude Include="Floor1.h" />
     <ClInclude Include="Item.h" />
     <ClInclude Include="ItemData.h" />
     <ClInclude Include="ItemFactroy.h" />
     <ClInclude Include="Key.h" />
+    <ClInclude Include="FloorBase.h" />
+    <ClInclude Include="MapAdvent.h" />
+    <ClInclude Include="MapManager.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="SceneBase.h" />
     <ClInclude Include="SceneInGame.h" />

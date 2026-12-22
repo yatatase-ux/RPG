@@ -39,14 +39,18 @@ void Player::GameStart()
 	}
 }
 
-bool Player::SelectRightMove(Key& key)
+int Player::SelectRightMove(Key& key)
 {
 	if (key.Push(RIGHT))
 	{
-		return true;
+		return 1;
+	}
+	if (key.Push(LEFT))
+	{
+		return 0;
 	}
 
-	return false;
+	return -1;	// ‚Ç‚¿‚ç‚à‰Ÿ‚³‚ê‚Ä‚¢‚È‚¢
 }
 
 int Player::Attack(int moveID)
